@@ -1,0 +1,9 @@
+"use strict";
+
+var _test = require("@playwright/test");
+(0, _test.test)('seed', async ({
+  page
+}) => {
+  // seed file for Playwright Generator
+});
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJuYW1lcyI6WyJfdGVzdCIsInJlcXVpcmUiLCJ0ZXN0IiwicGFnZSJdLCJzb3VyY2VzIjpbInNlZWQtZ2VuZXJhdG9yLnNwZWMudHMiXSwic291cmNlc0NvbnRlbnQiOlsiaW1wb3J0IHsgdGVzdCwgZXhwZWN0IH0gZnJvbSAnQHBsYXl3cmlnaHQvdGVzdCc7XG5cbnRlc3QoJ3NlZWQnLCBhc3luYyAoeyBwYWdlIH0pID0+IHtcbiAgLy8gc2VlZCBmaWxlIGZvciBQbGF5d3JpZ2h0IEdlbmVyYXRvclxufSk7XG4iXSwibWFwcGluZ3MiOiI7O0FBQUEsSUFBQUEsS0FBQSxHQUFBQyxPQUFBO0FBRUEsSUFBQUMsVUFBSSxFQUFDLE1BQU0sRUFBRSxPQUFPO0VBQUVDO0FBQUssQ0FBQyxLQUFLO0VBQy9CO0FBQUEsQ0FDRCxDQUFDIiwiaWdub3JlTGlzdCI6W119

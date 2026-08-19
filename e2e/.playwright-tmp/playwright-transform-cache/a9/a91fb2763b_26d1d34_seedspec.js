@@ -1,0 +1,11 @@
+"use strict";
+
+var _test = require("@playwright/test");
+_test.test.describe('Test group', () => {
+  (0, _test.test)('seed', async ({
+    page
+  }) => {
+    // generate code here.
+  });
+});
+//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJuYW1lcyI6WyJfdGVzdCIsInJlcXVpcmUiLCJ0ZXN0IiwiZGVzY3JpYmUiLCJwYWdlIl0sInNvdXJjZXMiOlsic2VlZC5zcGVjLnRzIl0sInNvdXJjZXNDb250ZW50IjpbImltcG9ydCB7IHRlc3QsIGV4cGVjdCB9IGZyb20gJ0BwbGF5d3JpZ2h0L3Rlc3QnO1xuXG50ZXN0LmRlc2NyaWJlKCdUZXN0IGdyb3VwJywgKCkgPT4ge1xuICB0ZXN0KCdzZWVkJywgYXN5bmMgKHsgcGFnZSB9KSA9PiB7XG4gICAgLy8gZ2VuZXJhdGUgY29kZSBoZXJlLlxuICB9KTtcbn0pO1xuIl0sIm1hcHBpbmdzIjoiOztBQUFBLElBQUFBLEtBQUEsR0FBQUMsT0FBQTtBQUVBQyxVQUFJLENBQUNDLFFBQVEsQ0FBQyxZQUFZLEVBQUUsTUFBTTtFQUNoQyxJQUFBRCxVQUFJLEVBQUMsTUFBTSxFQUFFLE9BQU87SUFBRUU7RUFBSyxDQUFDLEtBQUs7SUFDL0I7RUFBQSxDQUNELENBQUM7QUFDSixDQUFDLENBQUMiLCJpZ25vcmVMaXN0IjpbXX0=
