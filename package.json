@@ -69,7 +69,7 @@
     "gulp-rename": "^1.4.0",
     "gulp-sass": "^5.1.0",
     "husky": "^8.0.3",
-    "lint-staged": "^13.2.1",
+    "lint-staged": "^17.3.0",
     "normalize.css": "^5.0.0",
     "postcss-import": "^12.0.1",
     "process": "^0.11.10",
